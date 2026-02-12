@@ -8,10 +8,15 @@ I am Minho Jeong, 3rd grade in the [Dept. of Computer Science and Engineering, S
 Areas of interest are **data analysis** and **Artificial Intelligence**.
 
 **[I learn now](https://computer.seoultech.ac.kr/b_info/coursemap)**
--
+- Operating System
+- Computer Networks
+- Data Analysis
+- Computer vision
+- System Programming
+- Data Science Using Python
 
 
-
+## ▎ 📊 My Stats
 [![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=cecjmh)](https://solved.ac/cecjmh)
 
 
